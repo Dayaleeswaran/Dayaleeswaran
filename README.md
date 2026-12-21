@@ -16,7 +16,7 @@
 ## About me
 
 <p align="center">
-  <img src="./assets/about-me.svg" width="100%" alt="About me, typed out in a terminal: IT undergraduate at the University of Kelaniya from Vavuniya, Sri Lanka. Focus: machine learning, MLOps, DevOps and AI agents. Learning to take ML models to production. Looking for ML and MLOps internships." />
+  <img src="./assets/about-me.svg" width="100%" alt="About me, typed out in a terminal: IT undergraduate at the University of Kelaniya. Focus: machine learning, MLOps, DevOps and AI agents. Learning to take ML models to production. Looking for ML and MLOps internships." />
 </p>
 
 ## Open source contributions
@@ -44,7 +44,7 @@
 ## Tools I use
 
 <p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Tools by role. Languages: Python, TypeScript, JavaScript, Java, Kotlin, C. Machine learning: PyTorch, TensorFlow, scikit-learn, OpenCV. Cloud and DevOps: AWS, Google Cloud, Docker, GitHub Actions, Vercel, Linux. Backend and data: Node.js, Supabase, PostgreSQL, MySQL. Frontend: Next.js, React, Tailwind CSS. Testing: Playwright, Vitest. Also: Git, VS Code, Arduino, Blender, After Effects." />
+  <img src="./assets/stack.svg" width="100%" alt="Tools by role. Languages: Python, TypeScript, JavaScript, Java, Kotlin, C. Machine learning: PyTorch, TensorFlow, scikit-learn, OpenCV. Cloud and DevOps: AWS, Google Cloud, Docker, GitHub Actions, Vercel, Linux. Backend and data: Node.js, Supabase, PostgreSQL, MySQL. Frontend: Next.js, React, Tailwind CSS. Testing: Playwright, Vitest. Also: Git, VS Code, Arduino." />
 </p>
 
 ## On GitHub lately

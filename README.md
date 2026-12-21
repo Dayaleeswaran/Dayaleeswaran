@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/Dayaleeswaran">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00D4FF&center=true&vCenter=true&width=700&lines=IT+undergrad+at+the+University+of+Kelaniya;Into+DevOps+for+machine+learning;Taking+models+from+notebook+to+production;Building+voice+agents+for+Sinhala+and+Tamil+speakers;Open+to+ML+and+MLOps+internships" alt="A few lines about me" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00D4FF&center=true&vCenter=true&width=700&lines=IT+undergrad+at+the+University+of+Kelaniya;Into+DevOps+for+machine+learning;Taking+models+from+notebook+to+production;Learning+CI%2FCD%2C+containers+and+the+cloud;Open+to+ML+and+MLOps+internships" alt="A few lines about me" />
   </a>
 </p>
 

@@ -44,7 +44,7 @@
 ## Tools I use
 
 <p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Tools by role. Languages: Python, TypeScript, JavaScript, Java, Kotlin, C. Machine learning: PyTorch, TensorFlow, scikit-learn, OpenCV. Backend: Node.js, Express.js, FastAPI. Databases: PostgreSQL, MySQL, MongoDB, Supabase. Frontend: Next.js, React, Tailwind CSS. Cloud and DevOps: AWS, Google Cloud, Docker, GitHub Actions, Vercel. Testing: Playwright, Vitest. Dev tools: Git, Linux, VS Code, IntelliJ IDEA, Postman. Design and productivity: Figma, Google Sheets. Hardware: Arduino, microcontrollers." />
+  <img src="./assets/stack.svg" width="100%" alt="Tools by role. Languages: Python, TypeScript, JavaScript, Java, Kotlin, C. Machine learning: PyTorch, TensorFlow, scikit-learn, OpenCV. Backend: Node.js, Express.js, FastAPI. Databases: PostgreSQL, MySQL, MongoDB, Supabase. Frontend: Next.js, React, Tailwind CSS. Cloud and DevOps: AWS, Google Cloud, Docker, GitHub Actions, Vercel. Testing: Playwright, Vitest. Dev tools: Git, Linux, VS Code, IntelliJ IDEA, Postman. UI design: Figma, Google Stitch. Hardware: Arduino, microcontrollers." />
 </p>
 
 ## On GitHub lately

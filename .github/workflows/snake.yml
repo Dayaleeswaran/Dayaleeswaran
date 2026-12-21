@@ -17,17 +17,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # runs before snk: snk is a Docker action and leaves dist/ owned by root
+      - name: Draw contribution activity graph
+        run: python scripts/activity_graph.py "${{ github.repository_owner }}" dist/activity-graph.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg?color_snake=302b63
             dist/github-snake-dark.svg?palette=github-dark&color_snake=00d4ff
-
-      - name: Draw contribution activity graph
-        run: python scripts/activity_graph.py "${{ github.repository_owner }}" dist/activity-graph.svg
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:

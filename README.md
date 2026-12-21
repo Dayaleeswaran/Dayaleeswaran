@@ -54,7 +54,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dayaleeswaran&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00D4FF&line=302b63&point=ffffff&area=true" width="100%" alt="Contribution activity graph" />
+  <img src="https://raw.githubusercontent.com/Dayaleeswaran/Dayaleeswaran/output/activity-graph.svg" width="100%" alt="Contribution activity over the last 31 days" />
 </p>
 
 <p align="center">

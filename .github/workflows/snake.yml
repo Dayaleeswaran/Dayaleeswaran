@@ -27,7 +27,7 @@ jobs:
         run: python scripts/open_source.py "${{ github.repository_owner }}" dist/open-source.svg
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          EXCLUDE_OWNERS: University-Service-Platform
+          EXCLUDE_OWNERS: University-Service-Platform Sasivarnasarma
 
       - uses: Platane/snk@v3
         with:

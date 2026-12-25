@@ -22,7 +22,7 @@
 ## Open source contributions
 
 <p align="center">
-  <a href="https://github.com/search?q=author%3ADayaleeswaran+is%3Apr+is%3Amerged+-user%3ADayaleeswaran+-user%3AUniversity-Service-Platform&type=pullrequests">
+  <a href="https://github.com/search?q=author%3ADayaleeswaran+is%3Apr+is%3Amerged+-user%3ADayaleeswaran+-user%3AUniversity-Service-Platform+-user%3ASasivarnasarma&type=pullrequests">
     <img src="https://raw.githubusercontent.com/Dayaleeswaran/Dayaleeswaran/output/open-source.svg" width="100%" alt="Merged pull requests to other people's open source projects, updated daily" />
   </a>
 </p>

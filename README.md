@@ -22,24 +22,10 @@
 ## Open source contributions
 
 <p align="center">
-  <a href="https://github.com/search?q=author%3ADayaleeswaran+is%3Apr+-user%3ADayaleeswaran&type=pullrequests">
-    <img src="./assets/open-source.svg" width="100%" alt="Pull requests to other people's projects: three to ThunderID and two to Agent-Reach" />
+  <a href="https://github.com/search?q=author%3ADayaleeswaran+is%3Apr+is%3Amerged+-user%3ADayaleeswaran+-user%3AUniversity-Service-Platform&type=pullrequests">
+    <img src="https://raw.githubusercontent.com/Dayaleeswaran/Dayaleeswaran/output/open-source.svg" width="100%" alt="Merged pull requests to other people's open source projects, updated daily" />
   </a>
 </p>
-
-<details>
-<summary>Links and live status</summary>
-<br/>
-
-| Project | Pull request | Status |
-|:--|:--|:--|
-| [ThunderID](https://github.com/thunder-id/thunderid) | [Stop the Control Plane console asking for flow metadata on every page](https://github.com/thunder-id/thunderid/pull/7520) | <img src="https://img.shields.io/github/pulls/detail/state/thunder-id/thunderid/7520?style=flat-square&label=" alt="status" /> |
-| [ThunderID](https://github.com/thunder-id/thunderid) | [Send the OTP to the number entered on a retry](https://github.com/thunder-id/thunderid/pull/7505) | <img src="https://img.shields.io/github/pulls/detail/state/thunder-id/thunderid/7505?style=flat-square&label=" alt="status" /> |
-| [ThunderID](https://github.com/thunder-id/thunderid) | [Give the duplicated flow executor error codes their own numbers](https://github.com/thunder-id/thunderid/pull/7499) | <img src="https://img.shields.io/github/pulls/detail/state/thunder-id/thunderid/7499?style=flat-square&label=" alt="status" /> |
-| [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | [Replace the deleted Bilibili live-test sample](https://github.com/Panniantong/Agent-Reach/pull/1052) | <img src="https://img.shields.io/github/pulls/detail/state/Panniantong/Agent-Reach/1052?style=flat-square&label=" alt="status" /> |
-| [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | [Skip symlink-only skill tests when symlinks are unavailable](https://github.com/Panniantong/Agent-Reach/pull/1050) | <img src="https://img.shields.io/github/pulls/detail/state/Panniantong/Agent-Reach/1050?style=flat-square&label=" alt="status" /> |
-
-</details>
 
 ## Tools I use
 

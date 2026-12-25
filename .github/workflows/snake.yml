@@ -1,4 +1,4 @@
-name: Generate snake and activity graph
+name: Generate snake, activity graph and open source card
 
 on:
   schedule:
@@ -22,6 +22,12 @@ jobs:
         run: python scripts/activity_graph.py "${{ github.repository_owner }}" dist/activity-graph.svg
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Draw open source card from merged pull requests
+        run: python scripts/open_source.py "${{ github.repository_owner }}" dist/open-source.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EXCLUDE_OWNERS: University-Service-Platform
 
       - uses: Platane/snk@v3
         with:

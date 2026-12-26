@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" role="img" aria-label="749 contributions in the last 31 days, active on 19 of them, busiest 25 Dec (127)">
+<style>
+  .h { font-family: 'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif; font-size: 20px; font-weight: 600; fill: #e6edf3; }
+  .sub { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace; font-size: 13px; fill: #8b949e; }
+  .axis { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace; font-size: 11px; fill: #8b949e; }
+</style>
+<defs>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#00d4ff"/><stop offset="0.5" stop-color="#302b63"/><stop offset="1" stop-color="#00d4ff"/>
+    <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="8s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#00d4ff" stop-opacity=".35"/><stop offset="1" stop-color="#8b7cf6" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#8b7cf6"/><stop offset="1" stop-color="#00d4ff"/>
+  </linearGradient>
+</defs>
+<rect x="1.5" y="1.5" width="857" height="327" rx="14" fill="#0d1117" stroke="url(#edge)" stroke-width="1.5"/>
+<text class="h" x="30" y="40">Contribution activity</text>
+<text class="sub" x="30" y="60">749 contributions in the last 31 days, active on 19 of them, busiest 25 Dec (127)</text>
+<path d="M56 284 H826" stroke="#21262d"/>
+<text class="axis" x="44" y="288" text-anchor="end">0</text>
+<path d="M56 235.5 H826" stroke="#21262d"/>
+<text class="axis" x="44" y="239.5" text-anchor="end">50</text>
+<path d="M56 187 H826" stroke="#21262d"/>
+<text class="axis" x="44" y="191" text-anchor="end">100</text>
+<path d="M56 138.5 H826" stroke="#21262d"/>
+<text class="axis" x="44" y="142.5" text-anchor="end">150</text>
+<path d="M56 90 H826" stroke="#21262d"/>
+<text class="axis" x="44" y="94" text-anchor="end">200</text>
+<text class="axis" x="56" y="308" text-anchor="start">26 Nov</text>
+<text class="axis" x="184.3" y="308" text-anchor="middle">01 Dec</text>
+<text class="axis" x="312.7" y="308" text-anchor="middle">06 Dec</text>
+<text class="axis" x="441" y="308" text-anchor="middle">11 Dec</text>
+<text class="axis" x="569.3" y="308" text-anchor="middle">16 Dec</text>
+<text class="axis" x="697.7" y="308" text-anchor="middle">21 Dec</text>
+<text class="axis" x="826" y="308" text-anchor="end">26 Dec</text>
+<path d="M56 284 C60.3 283.5 73.1 281.7 81.7 281.1 C90.2 280.4 98.8 281.1 107.3 280.1 C115.9 270.3 124.4 232.3 133 221.9 C141.6 218 150.1 218 158.7 218 C167.2 221.1 175.8 237.3 184.3 240.3 C192.9 240.3 201.4 236.5 210 236.5 C218.6 243.7 227.1 284 235.7 284 C244.2 277.4 252.8 196.7 261.3 196.7 C269.9 196.7 278.4 270.7 287 284 C295.6 284 304.1 282.7 312.7 276.2 C321.2 269.8 329.8 250.9 338.3 245.2 C346.9 242.3 355.4 242.3 364 242.3 C372.6 248.8 381.1 277 389.7 284 C398.2 284 406.8 284 415.3 284 C423.9 284 432.4 284 441 284 C449.6 284 458.1 284 466.7 284 C475.2 284 483.8 284 492.3 284 C500.9 282.7 509.4 282.1 518 276.2 C526.6 270.4 535.1 249.1 543.7 249.1 C552.2 249.7 560.8 274.6 569.3 280.1 C577.9 282.1 586.4 281.7 595 282.1 C603.6 282.1 612.1 282.1 620.7 282.1 C629.2 282.4 637.8 283.7 646.3 284 C654.9 284 663.4 284 672 284 C680.6 278.7 689.1 252 697.7 252 C706.2 252 714.8 284 723.3 284 C731.9 281.4 740.4 248.4 749 236.5 C757.6 224.5 766.1 224.8 774.7 212.2 C783.2 199.6 791.8 160.8 800.3 160.8 C808.9 172.8 821.7 263.5 826 284 L826 284 L56 284 Z" fill="url(#fill)" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.2s" dur="0.8s" fill="freeze"/></path>
+<path d="M56 284 C60.3 283.5 73.1 281.7 81.7 281.1 C90.2 280.4 98.8 281.1 107.3 280.1 C115.9 270.3 124.4 232.3 133 221.9 C141.6 218 150.1 218 158.7 218 C167.2 221.1 175.8 237.3 184.3 240.3 C192.9 240.3 201.4 236.5 210 236.5 C218.6 243.7 227.1 284 235.7 284 C244.2 277.4 252.8 196.7 261.3 196.7 C269.9 196.7 278.4 270.7 287 284 C295.6 284 304.1 282.7 312.7 276.2 C321.2 269.8 329.8 250.9 338.3 245.2 C346.9 242.3 355.4 242.3 364 242.3 C372.6 248.8 381.1 277 389.7 284 C398.2 284 406.8 284 415.3 284 C423.9 284 432.4 284 441 284 C449.6 284 458.1 284 466.7 284 C475.2 284 483.8 284 492.3 284 C500.9 282.7 509.4 282.1 518 276.2 C526.6 270.4 535.1 249.1 543.7 249.1 C552.2 249.7 560.8 274.6 569.3 280.1 C577.9 282.1 586.4 281.7 595 282.1 C603.6 282.1 612.1 282.1 620.7 282.1 C629.2 282.4 637.8 283.7 646.3 284 C654.9 284 663.4 284 672 284 C680.6 278.7 689.1 252 697.7 252 C706.2 252 714.8 284 723.3 284 C731.9 281.4 740.4 248.4 749 236.5 C757.6 224.5 766.1 224.8 774.7 212.2 C783.2 199.6 791.8 160.8 800.3 160.8 C808.9 172.8 821.7 263.5 826 284" fill="none" stroke="url(#stroke)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1928" stroke-dashoffset="1928">
+  <animate attributeName="stroke-dashoffset" to="0" begin="0.3s" dur="2s" fill="freeze"/>
+</path>
+<circle cx="81.7" cy="281.1" r="0" fill="#0d1117" stroke="#00d4ff" stroke-width="2"><title>3 on 27 Nov</title><animate attributeName="r" values="0;5;3.5" begin="0.5s" dur="0.4s" fill="freeze"/></circle>
+<circle cx="107.3" cy="280.1" r="0" fill="#0d1117" stroke="#00d4ff" stroke-width="2"><title>4 on 28 Nov</title><animate attributeName="r" values="0;5;3.5" begin="0.5s" dur="0.4s" fill="freeze"/></circle>
+<circle cx="133" cy="221.9" r="0" fill="#0d1117" stroke="#00d4ff" stroke-width="2"><title>64 on 29 Nov</title><animate attributeName="r" values="0;5;3.5" begin="0.6s" dur="0.4s" fill="freeze"/></circle>
+<circle cx="158.7" cy="218" r="0" fill="#0d1117" stroke="#00d4ff" stroke-width="2"><title>68 on 30 Nov</title><animate attributeName="r" values="0;5;3.5" begin="0.6s" dur="0.4s" fill="freeze"/></circle>
+<circle cx="184.3" cy="240.3" r="0" fill="#0d1117" stroke="#00d4ff" stroke-width="2"><title>45 on 01 Dec</title><animate attributeName="r" values="0;5;3.5" begin="0.7s" dur="0.4s" fill="freeze"/></circle>
+<circle cx="210" cy="236.5" r="0" fill="#0d1117" stroke="#00d4ff" stroke-width="2"><title>49 on 02 Dec</title><animate attributeName="r" values="0;5;3.5" begin="0.7s" dur="0.4s" fill="freeze"/></circle>
+<circle cx="261.3" cy="196.7" r="0" fill="#0d1117" stroke="#00d4ff" stroke-width="2"><title>90 on 04 Dec</title><animate attributeName="r" values="0;5;3.5" begin="0.8s" dur="0.4s" fill="freeze"/></circle>
+<circle cx="312.7" cy="276.2" r="0" fill="#0d1117" stroke="#00d4ff" stroke-width="2"><title>8 on 06 Dec</title><animate attributeName="r" values="0;5;3.5" begin="0.9s" dur="0.4s" fill="freeze"/></circle>
+<circle cx="338.3" cy="245.2" r="0" fill="#0d1117" stroke="#00d4ff" stroke-width="2"><title>40 on 07 Dec</title><animate attributeName="r" values="0;5;3.5" begin="1s" dur="0.4s" fill="freeze"/></circle>
+<circle cx="364" cy="242.3" r="0" fill="#0d1117" stroke="#00d4ff" stroke-width="2"><title>43 on 08 Dec</title><animate attributeName="r" values="0;5;3.5" begin="1s" dur="0.4s" fill="freeze"/></circle>
+<circle cx="518" cy="276.2" r="0" fill="#0d1117" stroke="#00d4ff" stroke-width="2"><title>8 on 14 Dec</title><animate attributeName="r" values="0;5;3.5" begin="1.4s" dur="0.4s" fill="freeze"/></circle>
+<circle cx="543.7" cy="249.1" r="0" fill="#0d1117" stroke="#00d4ff" stroke-width="2"><title>36 on 15 Dec</title><animate attributeName="r" values="0;5;3.5" begin="1.4s" dur="0.4s" fill="freeze"/></circle>
+<circle cx="569.3" cy="280.1" r="0" fill="#0d1117" stroke="#00d4ff" stroke-width="2"><title>4 on 16 Dec</title><animate attributeName="r" values="0;5;3.5" begin="1.5s" dur="0.4s" fill="freeze"/></circle>
+<circle cx="595" cy="282.1" r="0" fill="#0d1117" stroke="#00d4ff" stroke-width="2"><title>2 on 17 Dec</title><animate attributeName="r" values="0;5;3.5" begin="1.5s" dur="0.4s" fill="freeze"/></circle>
+<circle cx="620.7" cy="282.1" r="0" fill="#0d1117" stroke="#00d4ff" stroke-width="2"><title>2 on 18 Dec</title><animate attributeName="r" values="0;5;3.5" begin="1.6s" dur="0.4s" fill="freeze"/></circle>
+<circle cx="697.7" cy="252" r="0" fill="#0d1117" stroke="#00d4ff" stroke-width="2"><title>33 on 21 Dec</title><animate attributeName="r" values="0;5;3.5" begin="1.7s" dur="0.4s" fill="freeze"/></circle>
+<circle cx="749" cy="236.5" r="0" fill="#0d1117" stroke="#00d4ff" stroke-width="2"><title>49 on 23 Dec</title><animate attributeName="r" values="0;5;3.5" begin="1.8s" dur="0.4s" fill="freeze"/></circle>
+<circle cx="774.7" cy="212.2" r="0" fill="#0d1117" stroke="#00d4ff" stroke-width="2"><title>74 on 24 Dec</title><animate attributeName="r" values="0;5;3.5" begin="1.9s" dur="0.4s" fill="freeze"/></circle>
+<circle cx="800.3" cy="160.8" r="0" fill="#0d1117" stroke="#00d4ff" stroke-width="2"><title>127 on 25 Dec</title><animate attributeName="r" values="0;5;3.5" begin="1.9s" dur="0.4s" fill="freeze"/></circle>
+</svg>
